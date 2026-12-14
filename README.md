@@ -12,7 +12,7 @@ A desktop calculator built with Python that performs standard arithmetic operati
 2. Make sure Python 3 is installed on your system.
 3. Run the script:
    ```bash
-   python Calculator-MK_I.py
+   python calculator-MK_I.py
 
 ## Acknowledgments
 Built while following the Python calculator tutorial by **Kenny Yip Coding**, with custom adjustments.
