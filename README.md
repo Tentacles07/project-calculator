@@ -1,3 +1,15 @@
-# Project_Calculator
-This is my first big project, which is simple calculator  \
-which I made with the help of calculator in python video by Kenny Yip Coding
+# Project Calculator
+
+A desktop calculator built with Python that performs standard arithmetic operations through a clean graphical interface.
+
+## Features
+- Basic arithmetic: addition, subtraction, multiplication, and division
+- Decimal point support and clear/reset functionality
+- Responsive button layout
+
+## How to Run
+1. Clone or download this repository.
+2. Make sure Python 3 is installed on your system.
+3. Run the script:
+   ```bash
+   python Calculator-MK_I.py
